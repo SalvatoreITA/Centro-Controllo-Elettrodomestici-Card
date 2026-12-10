@@ -14,7 +14,7 @@ La card **si disegna da sola** a partire dallo *slug* (o dal nome) del device: n
 
 La card è adattiva: si riconfigura da sola in base al tuo impianto. Con il fotovoltaico (e l’eventuale batteria) mostra la ripartizione delle fonti e l’energia pulita; senza, si semplifica e mette in evidenza la potenza istantanea. Così va bene per tutti, con o senza impianto.
 
-## ✨ Novità  v3.2
+## ✨ Novità  v3.3
 
 ### Pulsanti al posto delle tendine
 Le sezioni a tendina (*Ciclo in corso*, *Statistiche*, *Controllo*) sono sostituite da una fila di pulsanti, nello stesso stile della DomHouse Battery Card:

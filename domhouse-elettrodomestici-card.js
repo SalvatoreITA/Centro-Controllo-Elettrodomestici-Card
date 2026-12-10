@@ -548,7 +548,8 @@ class DomHouseElettrodomesticoCard extends HTMLElement {
     return `
       :host { --dh-card: var(--card-background-color, #fff); --dh-text: var(--primary-text-color, #1a2228);
         --dh-muted: var(--secondary-text-color, #697782); --dh-border: var(--divider-color, #d8dee4);
-        --dh-tile: var(--secondary-background-color, #f4f6f8); --dh-tile2: color-mix(in srgb, var(--dh-tile) 70%, var(--dh-border));
+        --dh-tile: color-mix(in srgb, var(--dh-text) 6%, transparent); --dh-tile2: color-mix(in srgb, var(--dh-text) 11%, transparent);
+        --dh-edge: color-mix(in srgb, var(--dh-text) 16%, transparent);
         --dh-brand: var(--primary-color, #12a6a0); --dh-solar: #2eae63; --dh-grid: #e8902e; --dh-power: #3f8bd0; --dh-batt: #9d6ae0; --dh-danger: #e5484d; --dh-idle: #8894a0; }
       ha-card { padding: 0; overflow: hidden; color: var(--dh-text); }
       ha-card > * { padding-left: 14px; padding-right: 14px; }
@@ -601,9 +602,9 @@ class DomHouseElettrodomesticoCard extends HTMLElement {
       .tabs button[aria-selected="true"] { background: var(--dh-card); color: var(--dh-text); box-shadow: 0 1px 3px rgba(0,0,0,.14); }
       .btns { display: flex; gap: 6px; }
       .nb { flex: 1 1 0; min-width: 0; height: 32px; display: grid; place-items: center; padding: 0; cursor: pointer;
-        background: transparent; color: var(--dh-text); border: 1px solid var(--dh-border); border-radius: 9px; transition: background .15s, color .15s, border-color .15s; }
+        background: transparent; color: var(--dh-text); border: 1px solid var(--dh-edge); border-radius: 9px; transition: background .15s, color .15s, border-color .15s; }
       .nb svg { width: 16px; height: 16px; stroke-width: 2; }
-      .nb:hover { border-color: color-mix(in srgb, var(--dh-brand) 55%, var(--dh-border)); }
+      .nb:hover { border-color: color-mix(in srgb, var(--dh-brand) 55%, var(--dh-edge)); }
       .nb.on { background: color-mix(in srgb, var(--dh-brand) 10%, transparent); border-color: var(--dh-brand); color: var(--dh-brand); }
       .panel { margin-top: 10px; animation: dh-open .18s ease-out; }
       .ptitle { font-size: 11.5px; font-weight: 700; color: var(--dh-muted); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 8px; }
@@ -618,7 +619,7 @@ class DomHouseElettrodomesticoCard extends HTMLElement {
       .wk td:first-child, .wk th:first-child { text-align: left; } .wk tbody tr + tr td { border-top: 1px solid var(--dh-border); } .wk .d { color: var(--dh-muted); }
       [hidden] { display: none !important; }
       .line .lt.two { display: flex; flex-direction: column; gap: 2px; } .line .lt .hint { font-size: 12px; color: var(--dh-muted); }
-      .btn { font: inherit; font-size: 13px; font-weight: 650; border: 1px solid var(--dh-border); background: var(--dh-tile); color: var(--dh-text); padding: 7px 14px; border-radius: 10px; cursor: pointer; flex: none; }
+      .btn { font: inherit; font-size: 13px; font-weight: 650; border: 1px solid var(--dh-edge); background: var(--dh-tile); color: var(--dh-text); padding: 7px 14px; border-radius: 10px; cursor: pointer; flex: none; }
       .line .btn { margin-left: auto; } .btn:hover { filter: brightness(.96); }
       .btn.danger { background: #d9534f; border-color: #d9534f; color: #fff; }
       .confirm { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 10px 12px; margin: 2px 0 6px; border-radius: 12px; background: color-mix(in srgb, #d9534f 12%, transparent); font-size: 13px; }
